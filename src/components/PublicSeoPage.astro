@@ -1,5 +1,6 @@
 ---
 import Button from './Button.astro';
+import AnalyticsPrivacyPreference from './AnalyticsPrivacyPreference.astro';
 import Breadcrumb from './Breadcrumb.astro';
 import Container from './Container.astro';
 import { type Locale } from '../config/site';
@@ -60,6 +61,8 @@ const secondaryPath = pageKey === 'manual' || pageKey === 'mealPlanner'
         </section>
       ))}
     </section>
+
+    {pageKey === 'privacy' && <AnalyticsPrivacyPreference locale={locale} />}
 
     <section class="public-seo-page__related" aria-labelledby="public-related-title">
       <div>

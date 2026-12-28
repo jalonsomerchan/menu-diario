@@ -1,0 +1,73 @@
+---
+import type { Locale } from '../config/site';
+import { useTranslations } from '../i18n/ui';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = useTranslations(locale);
+---
+
+<section class="analytics-privacy" aria-labelledby="analytics-privacy-title">
+  <h2 id="analytics-privacy-title">{t('analytics.title')}</h2>
+  <p>{t('analytics.description')}</p>
+  <p>{t('analytics.noPersonalData')}</p>
+  <label class="analytics-privacy__preference">
+    <input type="checkbox" data-anonymous-analytics-preference disabled />
+    <span>{t('analytics.allow')}</span>
+  </label>
+  <p class="analytics-privacy__help">{t('analytics.preferenceHelp')}</p>
+</section>
+
+<script>
+  import { usageAnalytics } from '../scripts/usage-analytics.mjs';
+
+  const control = document.querySelector<HTMLInputElement>('[data-anonymous-analytics-preference]');
+  if (control) {
+    control.checked = usageAnalytics.isAllowed();
+    control.disabled = false;
+    control.addEventListener('change', () => {
+      usageAnalytics.setEnabled(control.checked);
+      control.checked = usageAnalytics.isAllowed();
+    });
+  }
+</script>
+
+<style>
+  .analytics-privacy {
+    display: grid;
+    gap: 0.9rem;
+    padding: clamp(1.25rem, 3vw, 1.65rem);
+    border: 1px solid var(--panel-border, var(--color-border));
+    border-radius: var(--radius-xl);
+    color: var(--color-text);
+    background: var(--panel-background, var(--color-surface));
+    box-shadow: var(--shadow-sm);
+  }
+  .analytics-privacy h2,
+  .analytics-privacy p {
+    margin: 0;
+  }
+  .analytics-privacy__preference {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    min-height: 44px;
+    padding: 0.8rem;
+    border: 1px solid var(--color-border);
+    border-radius: 0.8rem;
+    cursor: pointer;
+  }
+  .analytics-privacy__preference input {
+    width: 1.25rem;
+    height: 1.25rem;
+    flex-shrink: 0;
+    accent-color: var(--color-primary);
+  }
+  .analytics-privacy__help {
+    color: var(--color-muted);
+    font-size: 0.86rem;
+  }
+</style>

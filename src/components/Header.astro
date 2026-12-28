@@ -62,6 +62,7 @@ const moreItems = [
   { href: statisticsPath, icon: 'mdi:chart-line', label: ts('title') },
   { href: historyPath, icon: 'mdi:history', label: t('appNav.history') },
   { href: settingsPath, icon: 'mdi:cog-outline', label: t('appNav.settings') },
+  { href: getLocalizedPath('/politica-privacidad', locale), icon: 'mdi:shield-check-outline', label: t('analytics.nav') },
 ] as const;
 
 const isCurrent = (href: string) => {

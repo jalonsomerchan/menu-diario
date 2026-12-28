@@ -144,6 +144,9 @@ const onboardingPaths = {
     <MobileBottomNav locale={locale} />
     <Footer locale={locale} />
     <script>
+      import { usageAnalytics } from '../scripts/usage-analytics.mjs';
+      usageAnalytics.recordOpening();
+
       if (document.querySelector('[data-initial-onboarding]')) {
         import('../scripts/initial-onboarding.ts');
       }

@@ -547,5 +547,13 @@
   "notFound.eyebrow": "Error 404",
   "notFound.message": "La página que buscas no existe, se ha movido o todavía no ha sido creada.",
   "notFound.backHome": "Volver al inicio",
-  "a11y.skipToContent": "Saltar al contenido"
+  "a11y.skipToContent": "Saltar al contenido",
+  "analytics.title": "Estadísticas de uso",
+  "analytics.description": "Menu Diario cuenta las aperturas de la web de forma agregada mediante AlonApi.",
+  "analytics.noPersonalData": "Estas estadísticas no usan cookies ni identificadores. No se envían tu identidad, grupo familiar, platos, ingredientes, dieta, menús, fechas, notas, enlaces ni datos personales.",
+  "analytics.allow": "Permitir estadísticas de uso anónimas",
+  "analytics.preferenceHelp": "Solo se guarda tu preferencia en este navegador. Las señales Do Not Track y Global Privacy Control desactivan las estadísticas aunque marques la casilla.",
+  "analytics.nav": "Privacidad y estadísticas",
+  "analytics.navDescription": "Consulta y desactiva las estadísticas anónimas de uso.",
+  "analytics.footerNotice": "Medimos únicamente aperturas de la web de forma agregada. Consulta las opciones de privacidad."
 }
