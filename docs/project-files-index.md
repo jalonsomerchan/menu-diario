@@ -83,6 +83,7 @@ No incluye artefactos locales o generados como `.env`, `.astro/`, `dist/`, `node
 
 ## Componentes Astro
 
+- `src/components/AnalyticsPrivacyPreference.astro`: aviso y opción de desactivación de estadísticas anónimas de aperturas.
 - `src/components/AboutPage.astro`: pagina publica de informacion del proyecto.
 - `src/components/AdminGlobalDishesApp.astro`: interfaz de administracion de platos globales.
 - `src/components/AppPageShell.astro`: estructura comun para paginas privadas de aplicacion.
@@ -176,3 +177,8 @@ Las rutas de idioma por defecto viven directamente en `src/pages/`. Las equivale
 - `src/i18n/shopping-actions.ts`: textos de acciones de compra.
 - `src/i18n/menu-automation-actions.ts`: textos de acciones rapidas del menu, compra automatica e historial de platos.
 - `src/i18n/more-page.ts`: textos de la pagina Mas del toolbar movil.
+
+## Estadísticas de uso anónimas
+
+- `src/scripts/usage-analytics.mjs`: contador de aperturas con origen HTTPS cerrado y DNT/GPC.
+- `tests/usage-analytics.test.mjs`: tests de payload, origen, preferencia y envío sin reintentos.

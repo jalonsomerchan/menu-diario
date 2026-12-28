@@ -547,5 +547,13 @@
   "notFound.eyebrow": "Error 404",
   "notFound.message": "The page you are looking for does not exist, has moved or has not been created yet.",
   "notFound.backHome": "Back home",
-  "a11y.skipToContent": "Skip to content"
+  "a11y.skipToContent": "Skip to content",
+  "analytics.title": "Usage statistics",
+  "analytics.description": "Menu Diario counts website openings in aggregate through AlonApi.",
+  "analytics.noPersonalData": "These statistics use no cookies or identifiers. Your identity, family group, dishes, ingredients, diet, menus, dates, notes, links and personal data are not sent.",
+  "analytics.allow": "Allow anonymous usage statistics",
+  "analytics.preferenceHelp": "Only your preference is stored in this browser. Do Not Track and Global Privacy Control disable statistics even when this option is selected.",
+  "analytics.nav": "Privacy and statistics",
+  "analytics.navDescription": "Review and opt out of anonymous usage statistics.",
+  "analytics.footerNotice": "We only measure website openings in aggregate. Review the privacy options."
 }

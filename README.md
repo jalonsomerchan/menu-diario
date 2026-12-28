@@ -385,3 +385,8 @@ Antes de modificar el proyecto, una IA debe leer:
 La integración de Firebase se carga dinámicamente en el navegador desde los módulos oficiales versionados de Firebase Web SDK. Así se evita añadir dependencias nuevas al lockfile de npm y se mantiene el proyecto ligero.
 
 No se incluye ningún secreto en el repositorio. El fichero `.env` está ignorado por Git y solo debe existir en local o en el entorno de despliegue.
+
+
+## Estadísticas anónimas de uso
+
+En el dominio HTTPS menudiario2.alon.one se cuenta una apertura por documento mediante AlonApi. Solo se envían los valores fijos `game_slug: menudiario2` y `event: page_view`. Nunca se envían identidad, datos de cuenta o familia, platos, ingredientes, dietas, menús, fechas, contenido, entradas, rutas ni URLs; tampoco se usan cookies o identificadores de analítica ni se guardan o reenvían eventos fallidos. Se respetan DNT y GPC. La página Política de privacidad, accesible desde la navegación y el pie, permite desactivar la medición. Solo se guarda la preferencia en este navegador. La analítica está desactivada en otros orígenes, incluidos localhost y HTTP.
